@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Weather</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./css/style.css">
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+<div id="weatherBackground"></div>
+<!-- 🔝 NAVBAR -->
+<nav class="navbar">
+    <h1> Weatherforecast</h1>
+
+    <ul class="nav-links">
+        <li>Home</li>
+        <li>Download App</li>
+        <li>Contact us</li>
+    </ul>
+
+    
+</nav>
+
+<!-- 🌍 HERO -->
+<section class="hero">
+    <h2>
+        Seeing the weather of the whole world <br>
+        with <span>Dark Weather!</span>
+    </h2>
+
+    <!-- 🔍 SEARCH -->
+    <div class="controls">
+        <input type="text" id="searchInput" placeholder="Search city...">
+        <button onclick="getWeatherFromInput()">Search</button>
+    </div>
+</section>
+
+<!-- 🌤️ WEATHER CARDS -->
+<section class="cards" id="cardsContainer"></section>
+
+<script src="./js/script.js"></script>
+</body>
+</html>
